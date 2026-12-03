@@ -44,7 +44,7 @@ public class AgoraSimDamosAVoltaAIsto {
         System.out.println("Amanhã vou trabalhar");
         // Atencao: Este atraso serve apenas para testar. Tem de ficar a 0 antes
         // de publicar!
-        AgoraSimTemosAForcaToda.agoraSimTemosAForcaToda(5_000);
+        AgoraSimTemosAForcaToda.agoraSimTemosAForcaToda(0);
         AgoraSimTemosAForcaToda.agoraSimHaFeNesteQuerer();
     }
 }

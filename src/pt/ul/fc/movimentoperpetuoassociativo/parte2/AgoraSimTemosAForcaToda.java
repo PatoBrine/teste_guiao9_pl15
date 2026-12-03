@@ -63,7 +63,7 @@ public class AgoraSimTemosAForcaToda {
     public static void eEuTenhoMaisQueFazer() {
         // sem argumentos, corre em modo lento, que só serve para depuração. Em produção é
         // preciso passar true.
-        eEuTenhoMaisQueFazer(false);
+        eEuTenhoMaisQueFazer(true);
     }
 
     public static void eEuTenhoMaisQueFazer(boolean modoRapido) {

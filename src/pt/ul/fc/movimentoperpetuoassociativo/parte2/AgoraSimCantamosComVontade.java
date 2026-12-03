@@ -28,7 +28,7 @@ public class AgoraSimCantamosComVontade {
     public static void agoraNaoQueFaltaUmImpresso() {
         // NOTA: Por defeito modoRapido = false (modo lento), que so serve para depuracao.
         // Antes de publicar, passar modoRapido = true!
-        agoraNaoQueFaltaUmImpresso(false);
+        agoraNaoQueFaltaUmImpresso(true);
     }
 
     public static void agoraNaoQueFaltaUmImpresso(boolean modoRapido) {
